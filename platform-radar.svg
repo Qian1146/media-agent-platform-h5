@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520">
+  <style>
+    .bg { fill: #fbfaf6; }
+    .grid { fill: none; stroke: #d8d2c8; stroke-width: 1; }
+    .axis { stroke: #b7afa2; stroke-width: 1.2; }
+    .label { font: 14px 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; fill: #3d3a34; }
+    .title { font: 18px 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; fill: #2f2b26; font-weight: 600; }
+    .note { font: 12px 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; fill: #6d665d; }
+    .legend { font: 13px 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; fill: #3d3a34; }
+  </style>
+
+  <rect class="bg" x="0" y="0" width="920" height="520" rx="16" />
+
+  <text class="title" x="40" y="42">图3.1 典型平台路径差异雷达图（示意）</text>
+
+  <g transform="translate(20,20)">
+    <polygon class="grid" points="240,80 430.2,218.2 357.6,441.8 122.4,441.8 49.8,218.2" />
+    <polygon class="grid" points="240,120 392.2,230.6 334,409.4 145.9,409.4 87.8,230.6" />
+    <polygon class="grid" points="240,160 354.1,243 310.6,377.1 169.4,377.1 125.9,243" />
+    <polygon class="grid" points="240,200 316.1,255.3 287,344.7 193,344.7 163.9,255.3" />
+    <polygon class="grid" points="240,240 278,267.6 263.5,312.4 216.5,312.4 202,267.6" />
+
+    <line class="axis" x1="240" y1="260" x2="240" y2="80" />
+    <line class="axis" x1="240" y1="260" x2="430.2" y2="218.2" />
+    <line class="axis" x1="240" y1="260" x2="357.6" y2="441.8" />
+    <line class="axis" x1="240" y1="260" x2="122.4" y2="441.8" />
+    <line class="axis" x1="240" y1="260" x2="49.8" y2="218.2" />
+
+    <text class="note" x="248" y="245">1</text>
+    <text class="note" x="248" y="205">2</text>
+    <text class="note" x="248" y="165">3</text>
+    <text class="note" x="248" y="125">4</text>
+    <text class="note" x="248" y="85">5</text>
+
+    <text class="label" x="196" y="56">构建灵活度</text>
+    <text class="label" x="454" y="214">低代码友好度</text>
+    <text class="label" x="328" y="468">运行能力完整度</text>
+    <text class="label" x="18" y="468">生态集成广度</text>
+    <text class="label" x="0" y="208">治理与自托管</text>
+
+    <polygon points="240,80 392.2,230.6 357.6,441.8 146,409.4 49.8,218.2" fill="#c65911" fill-opacity="0.16" stroke="#c65911" stroke-width="2.4" />
+    <circle cx="240" cy="80" r="3" fill="#c65911" />
+    <circle cx="392.2" cy="230.6" r="3" fill="#c65911" />
+    <circle cx="357.6" cy="441.8" r="3" fill="#c65911" />
+    <circle cx="146" cy="409.4" r="3" fill="#c65911" />
+    <circle cx="49.8" cy="218.2" r="3" fill="#c65911" />
+
+    <polygon points="240,116 430.2,218.2 334,409.4 146,409.4 87.8,230.6" fill="#3e6e7e" fill-opacity="0.14" stroke="#3e6e7e" stroke-width="2.4" />
+    <circle cx="240" cy="116" r="3" fill="#3e6e7e" />
+    <circle cx="430.2" cy="218.2" r="3" fill="#3e6e7e" />
+    <circle cx="334" cy="409.4" r="3" fill="#3e6e7e" />
+    <circle cx="146" cy="409.4" r="3" fill="#3e6e7e" />
+    <circle cx="87.8" cy="230.6" r="3" fill="#3e6e7e" />
+
+    <polygon points="240,80 392.2,230.6 310.6,377.1 122.4,441.8 87.8,230.6" fill="#578649" fill-opacity="0.14" stroke="#578649" stroke-width="2.4" />
+    <circle cx="240" cy="80" r="3" fill="#578649" />
+    <circle cx="392.2" cy="230.6" r="3" fill="#578649" />
+    <circle cx="310.6" cy="377.1" r="3" fill="#578649" />
+    <circle cx="122.4" cy="441.8" r="3" fill="#578649" />
+    <circle cx="87.8" cy="230.6" r="3" fill="#578649" />
+
+    <polygon points="240,152 430.2,218.2 310.6,377.1 122.4,441.8 163.9,255.3" fill="#8064a2" fill-opacity="0.12" stroke="#8064a2" stroke-width="2.4" />
+    <circle cx="240" cy="152" r="3" fill="#8064a2" />
+    <circle cx="430.2" cy="218.2" r="3" fill="#8064a2" />
+    <circle cx="310.6" cy="377.1" r="3" fill="#8064a2" />
+    <circle cx="122.4" cy="441.8" r="3" fill="#8064a2" />
+    <circle cx="163.9" cy="255.3" r="3" fill="#8064a2" />
+  </g>
+
+  <g transform="translate(600,120)">
+    <rect x="0" y="0" width="208" height="184" rx="10" fill="#fffefb" stroke="#d8d2c8" />
+    <text class="legend" x="18" y="28">图例</text>
+
+    <line x1="18" y1="54" x2="46" y2="54" stroke="#c65911" stroke-width="3" />
+    <text class="legend" x="58" y="58">Dify</text>
+
+    <line x1="18" y1="86" x2="46" y2="86" stroke="#3e6e7e" stroke-width="3" />
+    <text class="legend" x="58" y="90">Coze</text>
+
+    <line x1="18" y1="118" x2="46" y2="118" stroke="#578649" stroke-width="3" />
+    <text class="legend" x="58" y="122">n8n</text>
+
+    <line x1="18" y1="150" x2="46" y2="150" stroke="#8064a2" stroke-width="3" />
+    <text class="legend" x="58" y="154">Make</text>
+
+    <text class="note" x="104" y="176" text-anchor="middle">评分范围为 1-5，表示相对能力位置。</text>
+  </g>
+</svg>
